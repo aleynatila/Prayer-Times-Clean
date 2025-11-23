@@ -1,0 +1,89 @@
+{
+  "prayerTimes": "Namaz Vakitleri",
+  "nextPrayer": "Gelecek Namaz",
+  "qiblaDirection": "Kıble Yönü",
+  "settings": "Ayarlar",
+  "quoteOfDay": "Günün Sözü",
+  "loading": "Yükleniyor...",
+  "retry": "Tekrar Dene",
+  "unknown": "Bilinmiyor",
+  "lastUpdate": "Son Güncelleme",
+  "findQibla": "Kıble Yönünü Bul",
+  "prayers": {
+    "Fajr": "İmsak",
+    "Sunrise": "Güneş",
+    "Dhuhr": "Öğle",
+    "Asr": "İkindi",
+    "Maghrib": "Akşam",
+    "Isha": "Yatsı"
+  },
+  "next": "Sonraki",
+  "qiblaSubtitle": "Telefonunuzu yere paralel tutun",
+  "distanceToMakkah": "Kabe'ye Uzaklık",
+  "qiblaBearing": "Kıble Açısı",
+  "qiblaInstructions": "Yeşil ok Kıble yönünü gösteriyor. Telefonunuzu düz tutun ve ok yukarıyı gösterene kadar dönün.",
+  "notifications": "Bildirimler",
+  "enableNotification": "Bildirim gönder",
+  "testNotification": "Bildirimi Test Et",
+  "testNotificationDesc": "Test bildirimi gönder",
+  "notificationPermissionDenied": "Bildirim izni verilmedi. Lütfen ayarlardan izin verin.",
+  "restartRequired": "Değişikliklerin geçerli olması için lütfen uygulamayı yeniden başlatın",
+  "settingsSaved": "Ayarlar başarıyla kaydedildi",
+  "settingsError": "Ayarlar kaydedilemedi",
+  "appearance": "Görünüm",
+  "theme": "Tema",
+  "themes": {
+    "light": "Açık",
+    "dark": "Koyu",
+    "system": "Sistem"
+  },
+  "language": "Dil",
+  "selectLanguage": "Dil Seçin",
+  "selectTheme": "Tema Seçin",
+  "cancel": "İptal",
+  "about": "Hakkında",
+  "version": "Sürüm",
+  "privacyPolicy": "Gizlilik Politikası",
+  "support": "Destek",
+  "madeWithLove": "Sevgiyle yapıldı",
+  "categories": {
+    "all": "Tümü",
+    "quran": "Kuran",
+    "hadith": "Hadis",
+    "prayer": "Dua"
+  },
+  "refresh": "Yenile",
+  "share": "Paylaş",
+  "story": "Hikaye",
+  "shareQuote": "Sözü Paylaş",
+  "sharingNotAvailable": "Bu cihazda paylaşım özelliği kullanılamıyor",
+  "shareError": "Paylaşılamadı. Lütfen tekrar deneyin.",
+  "error": "Hata",
+  "browseQuotes": "Sözlere Gözat",
+  "storyBackground": "Hikaye Arka Planı",
+  "shareToStory": "Hikayede Paylaş",
+  "preview": "Önizleme",
+  "selectBackground": "Arka Plan Seç",
+  "chooseBackground": "Arka Plan Seçin",
+  "onboarding": {
+    "skip": "Atla",
+    "next": "İleri",
+    "getStarted": "Başlayalım",
+    "page1": {
+      "title": "Namaz Vakitleri",
+      "description": "Konumunuza göre doğru namaz vakitlerini öğrenin"
+    },
+    "page2": {
+      "title": "Kıble Yönü",
+      "description": "Dünyanın her yerinden Kıble yönünü kolayca bulun"
+    },
+    "page3": {
+      "title": "Günlük Sözler",
+      "description": "İslami sözler ve dualarla ilham alın"
+    },
+    "page4": {
+      "title": "Bildirimler",
+      "description": "Zamanında bildirimlerle namaz vaktini asla kaçırmayın"
+    }
+  }
+}

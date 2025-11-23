@@ -1,0 +1,89 @@
+{
+  "prayerTimes": "Prayer Times",
+  "nextPrayer": "Next Prayer",
+  "qiblaDirection": "Qibla Direction",
+  "settings": "Settings",
+  "quoteOfDay": "Quote of the Day",
+  "loading": "Loading...",
+  "retry": "Retry",
+  "unknown": "Unknown",
+  "lastUpdate": "Last Update",
+  "findQibla": "Find Qibla Direction",
+  "prayers": {
+    "Fajr": "Fajr",
+    "Sunrise": "Sunrise",
+    "Dhuhr": "Dhuhr",
+    "Asr": "Asr",
+    "Maghrib": "Maghrib",
+    "Isha": "Isha"
+  },
+  "next": "Next",
+  "qiblaSubtitle": "Hold your phone parallel to the ground",
+  "distanceToMakkah": "Distance to Makkah",
+  "qiblaBearing": "Qibla Bearing",
+  "qiblaInstructions": "The green arrow points to Qibla. Hold your phone flat and rotate until the arrow points up.",
+  "notifications": "Notifications",
+  "enableNotification": "Send notification",
+  "testNotification": "Test Notification",
+  "testNotificationDesc": "Send a test notification",
+  "notificationPermissionDenied": "Notification permission denied. Please enable it in settings.",
+  "restartRequired": "Please restart the app for changes to take effect",
+  "settingsSaved": "Settings saved successfully",
+  "settingsError": "Failed to save settings",
+  "appearance": "Appearance",
+  "theme": "Theme",
+  "themes": {
+    "light": "Light",
+    "dark": "Dark",
+    "system": "System"
+  },
+  "language": "Language",
+  "selectLanguage": "Select Language",
+  "selectTheme": "Select Theme",
+  "cancel": "Cancel",
+  "about": "About",
+  "version": "Version",
+  "privacyPolicy": "Privacy Policy",
+  "support": "Support",
+  "madeWithLove": "Made with love",
+  "categories": {
+    "all": "All",
+    "quran": "Quran",
+    "hadith": "Hadith",
+    "prayer": "Prayer"
+  },
+  "refresh": "Refresh",
+  "share": "Share",
+  "story": "Story",
+  "shareQuote": "Share Quote",
+  "sharingNotAvailable": "Sharing is not available on this device",
+  "shareError": "Failed to share. Please try again.",
+  "error": "Error",
+  "browseQuotes": "Browse Quotes",
+  "storyBackground": "Story Background",
+  "shareToStory": "Share to Story",
+  "preview": "Preview",
+  "selectBackground": "Select Background",
+  "chooseBackground": "Choose Background",
+  "onboarding": {
+    "skip": "Skip",
+    "next": "Next",
+    "getStarted": "Get Started",
+    "page1": {
+      "title": "Prayer Times",
+      "description": "Get accurate prayer times based on your location"
+    },
+    "page2": {
+      "title": "Qibla Direction",
+      "description": "Find the Qibla direction anywhere in the world"
+    },
+    "page3": {
+      "title": "Daily Quotes",
+      "description": "Get inspired with Islamic quotes and prayers"
+    },
+    "page4": {
+      "title": "Notifications",
+      "description": "Never miss a prayer time with timely notifications"
+    }
+  }
+}

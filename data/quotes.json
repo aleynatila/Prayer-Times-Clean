@@ -1,0 +1,244 @@
+{
+  "quotes": [
+    {
+      "id": 1,
+      "category": "quran",
+      "tr": {
+        "text": "Allah'a tevekkül et. Allah, tevekkül edenleri sever.",
+        "source": "Al-i İmran 3:159"
+      },
+      "en": {
+        "text": "Put your trust in Allah. Indeed, Allah loves those who rely upon Him.",
+        "source": "Al-Imran 3:159"
+      }
+    },
+    {
+      "id": 2,
+      "category": "quran",
+      "tr": {
+        "text": "Muhakkak ki güçlükle beraber bir kolaylık vardır.",
+        "source": "İnşirah 94:6"
+      },
+      "en": {
+        "text": "Indeed, with hardship comes ease.",
+        "source": "Ash-Sharh 94:6"
+      }
+    },
+    {
+      "id": 3,
+      "category": "quran",
+      "tr": {
+        "text": "Rabbim bana ilim artır!",
+        "source": "Taha 20:114"
+      },
+      "en": {
+        "text": "My Lord, increase me in knowledge.",
+        "source": "Ta-Ha 20:114"
+      }
+    },
+    {
+      "id": 4,
+      "category": "hadith",
+      "tr": {
+        "text": "Müslüman, müslümanın kardeşidir. Ona zulmetmez ve onu yüzüstü bırakmaz.",
+        "source": "Buhari"
+      },
+      "en": {
+        "text": "A Muslim is a brother to a Muslim. He does not wrong him nor does he forsake him.",
+        "source": "Bukhari"
+      }
+    },
+    {
+      "id": 5,
+      "category": "quran",
+      "tr": {
+        "text": "Beni anın, ben de sizi anayım.",
+        "source": "Bakara 2:152"
+      },
+      "en": {
+        "text": "Remember Me; I will remember you.",
+        "source": "Al-Baqarah 2:152"
+      }
+    },
+    {
+      "id": 6,
+      "category": "hadith",
+      "tr": {
+        "text": "İnsanların en hayırlısı, insanlara faydalı olandır.",
+        "source": "Müslim"
+      },
+      "en": {
+        "text": "The best of people are those who bring the most benefit to others.",
+        "source": "Muslim"
+      }
+    },
+    {
+      "id": 7,
+      "category": "prayer",
+      "tr": {
+        "text": "Rabbim! Beni ve soyumdan gelenleri namazı devamlı kılanlardan eyle.",
+        "source": "İbrahim 14:40"
+      },
+      "en": {
+        "text": "My Lord, make me an establisher of prayer, and from my descendants.",
+        "source": "Ibrahim 14:40"
+      }
+    },
+    {
+      "id": 8,
+      "category": "quran",
+      "tr": {
+        "text": "Sabır ve namazla Allah'tan yardım isteyin.",
+        "source": "Bakara 2:45"
+      },
+      "en": {
+        "text": "Seek help through patience and prayer.",
+        "source": "Al-Baqarah 2:45"
+      }
+    },
+    {
+      "id": 9,
+      "category": "hadith",
+      "tr": {
+        "text": "Güzel ahlak, cennetteki evlerin en güzeline ulaştırır.",
+        "source": "Tirmizi"
+      },
+      "en": {
+        "text": "Good character will lead to the best homes in Paradise.",
+        "source": "Tirmidhi"
+      }
+    },
+    {
+      "id": 10,
+      "category": "quran",
+      "tr": {
+        "text": "O halde hangınız daha güzel amel işleyecek diye sizi imtihan etti.",
+        "source": "Mülk 67:2"
+      },
+      "en": {
+        "text": "That He may test you as to which of you is best in deed.",
+        "source": "Al-Mulk 67:2"
+      }
+    },
+    {
+      "id": 11,
+      "category": "prayer",
+      "tr": {
+        "text": "Rabbimiz! Dünyada da ahirette de bize iyilik ver.",
+        "source": "Bakara 2:201"
+      },
+      "en": {
+        "text": "Our Lord, give us good in this world and in the Hereafter.",
+        "source": "Al-Baqarah 2:201"
+      }
+    },
+    {
+      "id": 12,
+      "category": "hadith",
+      "tr": {
+        "text": "Allah'a en sevimli amel, az da olsa devamlı olanıdır.",
+        "source": "Buhari"
+      },
+      "en": {
+        "text": "The most beloved deed to Allah is the one that is done consistently, even if it is small.",
+        "source": "Bukhari"
+      }
+    },
+    {
+      "id": 13,
+      "category": "quran",
+      "tr": {
+        "text": "Kim bir iyilik yaparsa, kendisine onun on katı verilir.",
+        "source": "En'am 6:160"
+      },
+      "en": {
+        "text": "Whoever brings a good deed will receive tenfold.",
+        "source": "Al-An'am 6:160"
+      }
+    },
+    {
+      "id": 14,
+      "category": "quran",
+      "tr": {
+        "text": "Allah, kullarına karşı çok şefkatli ve merhametlidir.",
+        "source": "Şura 42:19"
+      },
+      "en": {
+        "text": "Allah is kind and merciful to His servants.",
+        "source": "Ash-Shura 42:19"
+      }
+    },
+    {
+      "id": 15,
+      "category": "hadith",
+      "tr": {
+        "text": "Gülümsemen, kardeşine bir sadakadır.",
+        "source": "Tirmizi"
+      },
+      "en": {
+        "text": "Your smile for your brother is a charity.",
+        "source": "Tirmidhi"
+      }
+    },
+    {
+      "id": 16,
+      "category": "prayer",
+      "tr": {
+        "text": "Ya Rabbi! Göğsümü genişlet, işimi kolaylaştır.",
+        "source": "Taha 20:25-26"
+      },
+      "en": {
+        "text": "My Lord, expand for me my breast and ease for me my task.",
+        "source": "Ta-Ha 20:25-26"
+      }
+    },
+    {
+      "id": 17,
+      "category": "quran",
+      "tr": {
+        "text": "Allah'ın rahmeti, iyilik yapanlara yakındır.",
+        "source": "A'raf 7:56"
+      },
+      "en": {
+        "text": "Indeed, the mercy of Allah is near to the doers of good.",
+        "source": "Al-A'raf 7:56"
+      }
+    },
+    {
+      "id": 18,
+      "category": "hadith",
+      "tr": {
+        "text": "Mümin, mümine ayna gibidir.",
+        "source": "Ebu Davud"
+      },
+      "en": {
+        "text": "The believer is a mirror to the believer.",
+        "source": "Abu Dawood"
+      }
+    },
+    {
+      "id": 19,
+      "category": "quran",
+      "tr": {
+        "text": "O, tevbe edenleri sever ve temizlenenleri sever.",
+        "source": "Bakara 2:222"
+      },
+      "en": {
+        "text": "Allah loves those who turn to Him and those who purify themselves.",
+        "source": "Al-Baqarah 2:222"
+      }
+    },
+    {
+      "id": 20,
+      "category": "prayer",
+      "tr": {
+        "text": "Rabbimiz! Sabır nasip et, ayaklarımızı sabit kıl.",
+        "source": "Bakara 2:250"
+      },
+      "en": {
+        "text": "Our Lord, pour upon us patience and plant firmly our feet.",
+        "source": "Al-Baqarah 2:250"
+      }
+    }
+  ]
+}

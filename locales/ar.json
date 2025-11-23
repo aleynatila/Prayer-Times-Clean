@@ -1,0 +1,89 @@
+{
+  "prayerTimes": "أوقات الصلاة",
+  "nextPrayer": "الصلاة القادمة",
+  "qiblaDirection": "اتجاه القبلة",
+  "settings": "الإعدادات",
+  "quoteOfDay": "اقتباس اليوم",
+  "loading": "جارٍ التحميل...",
+  "retry": "إعادة المحاولة",
+  "unknown": "غير معروف",
+  "lastUpdate": "آخر تحديث",
+  "findQibla": "ابحث عن اتجاه القبلة",
+  "prayers": {
+    "Fajr": "الفجر",
+    "Sunrise": "الشروق",
+    "Dhuhr": "الظهر",
+    "Asr": "العصر",
+    "Maghrib": "المغرب",
+    "Isha": "العشاء"
+  },
+  "next": "التالي",
+  "qiblaSubtitle": "أمسك هاتفك بشكل موازٍ للأرض",
+  "distanceToMakkah": "المسافة إلى مكة",
+  "qiblaBearing": "زاوية القبلة",
+  "qiblaInstructions": "يشير السهم الأخضر إلى القبلة. أمسك هاتفك بشكل مسطح ودُر حتى يشير السهم إلى الأعلى.",
+  "notifications": "الإشعارات",
+  "enableNotification": "إرسال إشعار",
+  "testNotification": "اختبار الإشعار",
+  "testNotificationDesc": "إرسال إشعار تجريبي",
+  "notificationPermissionDenied": "تم رفض إذن الإشعارات. يرجى تفعيله في الإعدادات.",
+  "restartRequired": "يرجى إعادة تشغيل التطبيق لتطبيق التغييرات",
+  "settingsSaved": "تم حفظ الإعدادات بنجاح",
+  "settingsError": "فشل حفظ الإعدادات",
+  "appearance": "المظهر",
+  "theme": "السمة",
+  "themes": {
+    "light": "فاتح",
+    "dark": "داكن",
+    "system": "النظام"
+  },
+  "language": "اللغة",
+  "selectLanguage": "اختر اللغة",
+  "selectTheme": "اختر السمة",
+  "cancel": "إلغاء",
+  "about": "حول",
+  "version": "الإصدار",
+  "privacyPolicy": "سياسة الخصوصية",
+  "support": "الدعم",
+  "madeWithLove": "صُنع بحب",
+  "categories": {
+    "all": "الكل",
+    "quran": "القرآن",
+    "hadith": "الحديث",
+    "prayer": "الدعاء"
+  },
+  "refresh": "تحديث",
+  "share": "مشاركة",
+  "story": "القصة",
+  "shareQuote": "مشاركة الاقتباس",
+  "sharingNotAvailable": "المشاركة غير متوفرة على هذا الجهاز",
+  "shareError": "فشلت المشاركة. يرجى المحاولة مرة أخرى.",
+  "error": "خطأ",
+  "browseQuotes": "تصفح الاقتباسات",
+  "storyBackground": "خلفية القصة",
+  "shareToStory": "مشاركة في القصة",
+  "preview": "معاينة",
+  "selectBackground": "اختر الخلفية",
+  "chooseBackground": "اختر خلفية",
+  "onboarding": {
+    "skip": "تخطي",
+    "next": "التالي",
+    "getStarted": "ابدأ",
+    "page1": {
+      "title": "أوقات الصلاة",
+      "description": "احصل على أوقات صلاة دقيقة بناءً على موقعك"
+    },
+    "page2": {
+      "title": "اتجاه القبلة",
+      "description": "ابحث عن اتجاه القبلة في أي مكان في العالم"
+    },
+    "page3": {
+      "title": "اقتباسات يومية",
+      "description": "استلهم من الاقتباسات والأدعية الإسلامية"
+    },
+    "page4": {
+      "title": "الإشعارات",
+      "description": "لا تفوت أي وقت صلاة مع الإشعارات في الوقت المناسب"
+    }
+  }
+}
