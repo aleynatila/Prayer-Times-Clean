@@ -270,19 +270,23 @@ The application has been extensively optimized for production-grade performance:
 PrayerTimesClean/
 ├── android/              # Android native code
 ├── ios/                  # iOS native code
-├── components/           # Reusable UI components
-├── screens/              # Application screens
-├── hooks/                # Custom React hooks
-├── services/             # Business logic services
-├── contexts/             # React contexts
-├── utils/                # Utility functions
-├── config/               # Configuration files
-├── locales/              # Translation files
-├── data/                 # Static data
-├── assets/               # Images and fonts
-└── src/
-    ├── components/       # Additional components
-    └── theme/            # Theme configuration
+├── docs/                 # Project documentation
+├── src/                  # Application source code
+│   ├── assets/           # Static assets (fonts, images)
+│   ├── components/       # Reusable UI components
+│   ├── constants/        # Configuration and constants
+│   ├── contexts/         # React contexts
+│   ├── data/             # Static data files
+│   ├── hooks/            # Custom React hooks
+│   ├── locales/          # Translation files
+│   ├── navigation/       # Navigation configuration
+│   ├── screens/          # Application screens
+│   ├── services/         # Business logic services
+│   ├── theme/            # Theme configuration
+│   └── utils/            # Utility functions
+├── __tests__/            # Test files
+├── App.tsx               # Root application component
+└── index.js              # Application entry point
 ```
 
 ---

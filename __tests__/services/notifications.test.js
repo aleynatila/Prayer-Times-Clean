@@ -1,13 +1,13 @@
 import notifee from '@notifee/react-native';
 import { Platform } from 'react-native';
-import { NOTIFICATION_CONFIG } from '../../config/constants';
+import { NOTIFICATION_CONFIG } from '../../src/constants/constants';
 import {
   cancelAllNotifications,
   getScheduledNotifications,
   requestNotificationPermissions,
   schedulePrayerNotifications,
   sendTestNotification,
-} from '../../services/notifications';
+} from '../../src/services/notifications';
 
 jest.mock('@notifee/react-native', () => ({
   requestPermission: jest.fn(),

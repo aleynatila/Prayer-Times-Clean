@@ -1,18 +1,25 @@
 import axios from 'axios';
-import { ALADHAN_API_BASE_URL, ALADHAN_CALCULATION_METHOD } from '../config/constants';
+import {
+  ALADHAN_API_BASE_URL,
+  ALADHAN_CALCULATION_METHOD,
+} from '../constants/constants';
 
 /**
  * Fetch prayer times for a specific date and location
- * @param {number} latitude 
- * @param {number} longitude 
- * @param {Date} date 
+ * @param {number} latitude
+ * @param {number} longitude
+ * @param {Date} date
  * @returns {Promise<Object>} Prayer times data
  */
-export const fetchPrayerTimes = async (latitude, longitude, date = new Date()) => {
+export const fetchPrayerTimes = async (
+  latitude,
+  longitude,
+  date = new Date(),
+) => {
   try {
     const timestamp = Math.floor(date.getTime() / 1000);
     const timeZone = Intl.DateTimeFormat().resolvedOptions().timeZone;
-    
+
     const response = await axios.get(
       `${ALADHAN_API_BASE_URL}/timings/${timestamp}`,
       {
@@ -22,8 +29,8 @@ export const fetchPrayerTimes = async (latitude, longitude, date = new Date()) =
           method: ALADHAN_CALCULATION_METHOD,
           // Ensure accurate local times regardless of device offsets
           timezonestring: timeZone,
-        }
-      }
+        },
+      },
     );
 
     if (response.data && response.data.code === 200) {
@@ -47,16 +54,20 @@ export const fetchPrayerTimes = async (latitude, longitude, date = new Date()) =
 
 /**
  * Fetch prayer times by city name
- * @param {string} city 
- * @param {string} country 
- * @param {Date} date 
+ * @param {string} city
+ * @param {string} country
+ * @param {Date} date
  * @returns {Promise<Object>} Prayer times data
  */
-export const fetchPrayerTimesByCity = async (city, country = 'Turkey', date = new Date()) => {
+export const fetchPrayerTimesByCity = async (
+  city,
+  country = 'Turkey',
+  date = new Date(),
+) => {
   try {
     const timestamp = Math.floor(date.getTime() / 1000);
     const timeZone = Intl.DateTimeFormat().resolvedOptions().timeZone;
-    
+
     const response = await axios.get(
       `${ALADHAN_API_BASE_URL}/timingsByCity/${timestamp}`,
       {
@@ -65,8 +76,8 @@ export const fetchPrayerTimesByCity = async (city, country = 'Turkey', date = ne
           country,
           method: ALADHAN_CALCULATION_METHOD,
           timezonestring: timeZone,
-        }
-      }
+        },
+      },
     );
 
     if (response.data && response.data.code === 200) {
@@ -90,8 +101,8 @@ export const fetchPrayerTimesByCity = async (city, country = 'Turkey', date = ne
 
 /**
  * Get city name from coordinates using reverse geocoding
- * @param {number} latitude 
- * @param {number} longitude 
+ * @param {number} latitude
+ * @param {number} longitude
  * @returns {Promise<string>} City name
  */
 export const getCityName = async (latitude, longitude) => {
@@ -106,19 +117,21 @@ export const getCityName = async (latitude, longitude) => {
           format: 'json',
         },
         headers: {
-          'User-Agent': 'PrayerTimesApp/1.0'
-        }
-      }
+          'User-Agent': 'PrayerTimesApp/1.0',
+        },
+      },
     );
 
     if (response.data && response.data.address) {
-      return response.data.address.city || 
-             response.data.address.town || 
-             response.data.address.village || 
-             response.data.address.county ||
-             'Unknown';
+      return (
+        response.data.address.city ||
+        response.data.address.town ||
+        response.data.address.village ||
+        response.data.address.county ||
+        'Unknown'
+      );
     }
-    
+
     return 'Unknown';
   } catch (error) {
     console.error('Error getting city name:', error);
@@ -128,12 +141,13 @@ export const getCityName = async (latitude, longitude) => {
 
 /**
  * Parse prayer times from API response
- * @param {Object} timings 
+ * @param {Object} timings
  * @returns {Object} Formatted prayer times
  */
-export const parsePrayerTimes = (timings) => {
+export const parsePrayerTimes = timings => {
   // Some APIs may append timezone abbreviations, ensure HH:MM format
-  const takeTime = (val) => (val ? (val.match(/\b\d{1,2}:\d{2}\b/) || [val])[0] : '--:--');
+  const takeTime = val =>
+    val ? (val.match(/\b\d{1,2}:\d{2}\b/) || [val])[0] : '--:--';
   return {
     Fajr: takeTime(timings.Fajr),
     Sunrise: takeTime(timings.Sunrise),

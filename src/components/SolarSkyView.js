@@ -144,7 +144,7 @@ const SolarSkyView = ({ latitude, longitude, showTime = false, style }) => {
     }, 60000); // 60 seconds
 
     return () => clearInterval(interval);
-  }, []);
+  }, [currentTime, updateSunPosition]);
 
   // Get sky gradient colors based on time of day
   const getSkyGradient = () => {

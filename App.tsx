@@ -15,30 +15,30 @@ import { enableScreens } from 'react-native-screens';
 import Icon from 'react-native-vector-icons/MaterialCommunityIcons';
 
 // Screens
-import HomeScreen from './screens/HomeScreen';
-import OnboardingScreen from './screens/OnboardingScreen';
-import QiblaScreen from './screens/QiblaScreen';
-import QuoteScreen from './screens/QuoteScreen';
-import SettingsScreen from './screens/SettingsScreen';
+import HomeScreen from './src/screens/HomeScreen';
+import OnboardingScreen from './src/screens/OnboardingScreen';
+import QiblaScreen from './src/screens/QiblaScreen';
+import QuoteScreen from './src/screens/QuoteScreen';
+import SettingsScreen from './src/screens/SettingsScreen';
 
 // Components
-import OrbitTabBar from './components/OrbitTabBar';
+import OrbitTabBar from './src/components/OrbitTabBar';
 
 // Config
-import { STORAGE_KEYS } from './config/constants';
-import { getTheme } from './config/theme';
+import { STORAGE_KEYS } from './src/constants/constants';
+import { getTheme } from './src/constants/theme';
 
 // Translations
-import ar from './locales/ar.json';
-import en from './locales/en.json';
-import tr from './locales/tr.json';
+import ar from './src/locales/ar.json';
+import en from './src/locales/en.json';
+import tr from './src/locales/tr.json';
 
 // Utils
-import { detectLanguage, isRTL } from './utils/languageDetector';
+import { detectLanguage, isRTL } from './src/utils/languageDetector';
 
 // Theme context
-import { AuthProvider } from './contexts/AuthContext';
-import ThemeContext from './contexts/ThemeContext';
+import { AuthProvider } from './src/contexts/AuthContext';
+import ThemeContext from './src/contexts/ThemeContext';
 
 // Enable native screens for better performance
 enableScreens();

@@ -47,7 +47,7 @@ const QiblaCompass = ({
     }).start();
 
     previousAngle.current = newAngle;
-  }, [qiblaAngle]);
+  }, [qiblaAngle, rotateAnim]);
 
   useEffect(() => {
     // Pulse animation for arrow
@@ -81,7 +81,7 @@ const QiblaCompass = ({
         }),
       ]),
     ).start();
-  }, []);
+  }, [glowAnim, pulseAnim]);
 
   const rotation = rotateAnim.interpolate({
     inputRange: [-360, 0, 360, 720],

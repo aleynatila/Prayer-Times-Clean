@@ -5,7 +5,12 @@ import { Animated, Platform, StyleSheet, View } from 'react-native';
  * SkeletonLoader Component
  * Animated placeholder for loading states
  */
-const SkeletonLoader = ({ width = '100%', height = 20, borderRadius = 8, style }) => {
+const SkeletonLoader = ({
+  width = '100%',
+  height = 20,
+  borderRadius = 8,
+  style,
+}) => {
   const shimmerAnim = useRef(new Animated.Value(0)).current;
 
   useEffect(() => {
@@ -21,9 +26,9 @@ const SkeletonLoader = ({ width = '100%', height = 20, borderRadius = 8, style }
           duration: 1000,
           useNativeDriver: Platform.OS !== 'web',
         }),
-      ])
+      ]),
     ).start();
-  }, []);
+  }, [shimmerAnim]);
 
   const opacity = shimmerAnim.interpolate({
     inputRange: [0, 1],
@@ -54,27 +59,29 @@ export const SkeletonCard = ({ isDark = false }) => {
   const bgColor = isDark ? '#2A2D35' : '#E8E8E8';
 
   return (
-    <View style={[styles.card, { backgroundColor: isDark ? '#1E2129' : '#F5F5F5' }]}>
+    <View
+      style={[styles.card, { backgroundColor: isDark ? '#1E2129' : '#F5F5F5' }]}
+    >
       <View style={styles.cardContent}>
         {/* Icon Circle */}
-        <SkeletonLoader 
-          width={44} 
-          height={44} 
+        <SkeletonLoader
+          width={44}
+          height={44}
           borderRadius={22}
           style={{ backgroundColor: bgColor }}
         />
-        
+
         {/* Text Content */}
         <View style={styles.cardText}>
-          <SkeletonLoader 
-            width="60%" 
-            height={16} 
+          <SkeletonLoader
+            width="60%"
+            height={16}
             borderRadius={4}
             style={{ backgroundColor: bgColor, marginBottom: 8 }}
           />
-          <SkeletonLoader 
-            width="40%" 
-            height={13} 
+          <SkeletonLoader
+            width="40%"
+            height={13}
             borderRadius={4}
             style={{ backgroundColor: bgColor }}
           />
@@ -93,13 +100,13 @@ export const SkeletonSettings = ({ isDark = false }) => {
     <View style={styles.container}>
       {/* Section 1 */}
       <View style={styles.section}>
-        <SkeletonLoader 
-          width="30%" 
-          height={36} 
+        <SkeletonLoader
+          width="30%"
+          height={36}
           borderRadius={12}
-          style={{ 
+          style={{
             backgroundColor: isDark ? '#2A2D35' : '#E8E8E8',
-            marginBottom: 12 
+            marginBottom: 12,
           }}
         />
         <SkeletonCard isDark={isDark} />
@@ -115,13 +122,13 @@ export const SkeletonSettings = ({ isDark = false }) => {
 
       {/* Section 2 */}
       <View style={styles.section}>
-        <SkeletonLoader 
-          width="25%" 
-          height={36} 
+        <SkeletonLoader
+          width="25%"
+          height={36}
           borderRadius={12}
-          style={{ 
+          style={{
             backgroundColor: isDark ? '#2A2D35' : '#E8E8E8',
-            marginBottom: 12 
+            marginBottom: 12,
           }}
         />
         <SkeletonCard isDark={isDark} />
@@ -131,13 +138,13 @@ export const SkeletonSettings = ({ isDark = false }) => {
 
       {/* Section 3 */}
       <View style={styles.section}>
-        <SkeletonLoader 
-          width="20%" 
-          height={36} 
+        <SkeletonLoader
+          width="20%"
+          height={36}
           borderRadius={12}
-          style={{ 
+          style={{
             backgroundColor: isDark ? '#2A2D35' : '#E8E8E8',
-            marginBottom: 12 
+            marginBottom: 12,
           }}
         />
         <SkeletonCard isDark={isDark} />
@@ -165,15 +172,17 @@ const styles = StyleSheet.create({
   card: {
     borderRadius: 16,
     padding: 16,
-    ...(Platform.OS === 'web' ? {
-      boxShadow: '0 2px 8px rgba(0, 0, 0, 0.05)',
-    } : {
-      shadowColor: "#000",
-      shadowOffset: { width: 0, height: 1 },
-      shadowOpacity: 0.05,
-      shadowRadius: 4,
-      elevation: 2,
-    }),
+    ...(Platform.OS === 'web'
+      ? {
+          boxShadow: '0 2px 8px rgba(0, 0, 0, 0.05)',
+        }
+      : {
+          shadowColor: '#000',
+          shadowOffset: { width: 0, height: 1 },
+          shadowOpacity: 0.05,
+          shadowRadius: 4,
+          elevation: 2,
+        }),
   },
   cardContent: {
     flexDirection: 'row',

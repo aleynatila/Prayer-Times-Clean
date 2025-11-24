@@ -32,7 +32,7 @@ import Icon from 'react-native-vector-icons/MaterialCommunityIcons';
 import { captureRef } from 'react-native-view-shot';
 import BlurViewHeader, { getHeaderHeight } from '../components/BlurViewHeader';
 import IslamicPattern from '../components/IslamicPattern';
-import { getTheme } from '../config/theme';
+import { getTheme } from '../constants/theme';
 import ThemeContext from '../contexts/ThemeContext';
 import {
   formatQuoteForSharing,

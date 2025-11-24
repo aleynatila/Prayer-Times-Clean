@@ -6,8 +6,8 @@ import {
   getQuoteNotificationTime,
   scheduleDailyQuoteNotification,
   sendTestQuoteNotification,
-} from '../../services/quoteNotifications';
-import { getQuoteOfDay } from '../../services/quotes';
+} from '../../src/services/quoteNotifications';
+import { getQuoteOfDay } from '../../src/services/quotes';
 
 jest.mock('@notifee/react-native', () => ({
   cancelNotification: jest.fn(),
@@ -26,7 +26,7 @@ jest.mock('@notifee/react-native', () => ({
   },
 }));
 jest.mock('@react-native-async-storage/async-storage');
-jest.mock('../../services/quotes');
+jest.mock('../../src/services/quotes');
 
 describe('Quote Notifications Service', () => {
   beforeEach(() => {

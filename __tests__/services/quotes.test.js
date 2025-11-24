@@ -1,5 +1,5 @@
 import AsyncStorage from '@react-native-async-storage/async-storage';
-import quotesData from '../../data/quotes.json';
+import quotesData from '../../src/data/quotes.json';
 import {
   formatQuoteForSharing,
   getAllQuotes,
@@ -8,7 +8,7 @@ import {
   getQuotesByCategory,
   getRandomQuote,
   refreshQuote,
-} from '../../services/quotes';
+} from '../../src/services/quotes';
 
 jest.mock('@react-native-async-storage/async-storage');
 

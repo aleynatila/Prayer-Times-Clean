@@ -4,7 +4,7 @@ import notifee, {
   TriggerType,
 } from '@notifee/react-native';
 import { Platform } from 'react-native';
-import { NOTIFICATION_CONFIG, PRAYER_ORDER } from '../config/constants';
+import { NOTIFICATION_CONFIG, PRAYER_ORDER } from '../constants/constants';
 
 /**
  * Request notification permissions

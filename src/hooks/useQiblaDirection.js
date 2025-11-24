@@ -6,7 +6,7 @@ import {
   KAABA_LATITUDE,
   KAABA_LONGITUDE,
   SENSOR_CONFIG,
-} from '../config/constants';
+} from '../constants/constants';
 
 /**
  * Custom hook for calculating Qibla direction

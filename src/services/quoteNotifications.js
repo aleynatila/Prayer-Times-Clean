@@ -4,7 +4,7 @@ import notifee, {
   TriggerType,
 } from '@notifee/react-native';
 import AsyncStorage from '@react-native-async-storage/async-storage';
-import { NOTIFICATION_CONFIG } from '../config/constants';
+import { NOTIFICATION_CONFIG } from '../constants/constants';
 import { getQuoteOfDay } from './quotes';
 
 const QUOTE_NOTIFICATION_ID = 'daily-quote';

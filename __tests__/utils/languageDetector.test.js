@@ -4,7 +4,7 @@ import {
   getCountryName,
   getLanguageByCountry,
   isRTL,
-} from '../../utils/languageDetector';
+} from '../../src/utils/languageDetector';
 
 jest.mock('react-native-localize');
 

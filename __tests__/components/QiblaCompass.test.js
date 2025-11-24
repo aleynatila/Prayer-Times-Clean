@@ -1,5 +1,5 @@
 import { render } from '@testing-library/react-native';
-import QiblaCompass from '../../components/QiblaCompass';
+import QiblaCompass from '../../src/components/QiblaCompass';
 
 describe('QiblaCompass Component', () => {
   const mockTheme = {

@@ -2,7 +2,7 @@ import AsyncStorage from '@react-native-async-storage/async-storage';
 import Geolocation from '@react-native-community/geolocation';
 import { useCallback, useEffect, useState } from 'react';
 import { PermissionsAndroid, Platform } from 'react-native';
-import { PRAYER_ORDER, STORAGE_KEYS } from '../config/constants';
+import { PRAYER_ORDER, STORAGE_KEYS } from '../constants/constants';
 import {
   fetchPrayerTimes,
   getCityName,

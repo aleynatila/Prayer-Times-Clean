@@ -15,7 +15,7 @@ import {
 import LinearGradient from 'react-native-linear-gradient';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import Icon from 'react-native-vector-icons/MaterialCommunityIcons';
-import { STORAGE_KEYS } from '../config/constants';
+import { STORAGE_KEYS } from '../constants/constants';
 
 const { width: SCREEN_WIDTH } = Dimensions.get('window');
 

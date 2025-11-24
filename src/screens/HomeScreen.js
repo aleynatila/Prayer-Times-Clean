@@ -30,7 +30,7 @@ import { usePrayerTimes } from '../hooks/usePrayerTimes';
 // Components
 import BlurViewHeader, { getHeaderHeight } from '../components/BlurViewHeader';
 import PrayerCard from '../components/PrayerCard';
-import SolarSkyView from '../src/components/SolarSkyView';
+import SolarSkyView from '../components/SolarSkyView';
 
 /**
  * HomeScreen - Compact & Ambient Prayer Times Display

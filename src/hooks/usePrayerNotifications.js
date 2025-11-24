@@ -5,7 +5,7 @@ import notifee, {
 } from '@notifee/react-native';
 import { useCallback, useEffect } from 'react';
 import { PermissionsAndroid, Platform } from 'react-native';
-import { PRAYER_ORDER } from '../config/constants';
+import { PRAYER_ORDER } from '../constants/constants';
 
 /**
  * Custom hook for managing prayer time notifications

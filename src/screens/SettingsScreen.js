@@ -33,8 +33,8 @@ import {
   DEFAULT_SETTINGS,
   PRAYER_ORDER,
   STORAGE_KEYS,
-} from '../config/constants';
-import { getTheme } from '../config/theme';
+} from '../constants/constants';
+import { getTheme } from '../constants/theme';
 import ThemeContext from '../contexts/ThemeContext';
 import { usePrayerTimes } from '../hooks/usePrayerTimes';
 import {

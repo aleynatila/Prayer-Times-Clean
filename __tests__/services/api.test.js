@@ -4,7 +4,7 @@ import {
   fetchPrayerTimesByCity,
   getCityName,
   parsePrayerTimes,
-} from '../../services/api';
+} from '../../src/services/api';
 
 jest.mock('axios');
 
